@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    
+
+    <!-- Холст для частиц (звездочки) -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Экран загрузки -->
+    <div id="loading-screen">
+        <div class="loader">
+            ЗАГРУЗКА<br>СУПЕР-СИЛЫ...
+        </div>
+    </div>
+
+    <!-- Основной контент -->
+    <div class="container">
+        <div class="hero-header">
+            <h1>С ДНЕМ РОЖДЕНИЯ, СУПЕР-ПАПА!</h1>
+            <div class="subtitle">Твой уровень героизма зашкаливает!</div>
+        </div>
+
+        <!-- Музыкальный блок (в реальности музыка не включится без файла, но я сделал кнопку с функцией) -->
+        <div style="text-align: center;">
+            <div class="music-player">
+                <button id="toggleMusic">🔊 ВКЛЮЧИТЬ ГИМН ГЕРОЕВ</button>
+                <audio id="bg-music" loop>
+                     <source src="./white_records-dark-gladiator-cinematic-background-music-for-video-stories-short-2-491540.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+        </div>
+
+        <!-- Специальное сообщение -->
+        <div class="main-birthday-message">
+            ⚡ Твой главный супер-козырь - это наша семья! ⚡
+        </div>
+
+        <!-- Сетка гаджетов -->
+        <div class="gadget-grid">
+            <!-- Счетчик силы -->
+            <div class="gadget power-counter">
+                <h2>ИЗМЕРИТЕЛЬ СИЛЫ</h2>
+                <div class="power-bar">
+                    <div id="power-fill" style="width: 50%;"></div>
+                </div>
+                <button id="power-btn">💪 НАЖМИ, ЧТОБЫ СТАТЬ СИЛЬНЕЕ!</button>
+                <p id="power-text" style="margin-top: 20px; font-size: 1.3rem;">Уровень: <span id="power-level">5</span>/10</p>
+            </div>
+
+            <!-- Цитаты героев -->
+            <div class="gadget">
+                <h2>📢 ЛИГА ПАПЫ</h2>
+                <div class="quote-box">
+                    <div id="quote-text">Ты настоящий герой для нас!</div>
+                    <button id="new-quote">⚡ Новая цитата</button>
+                </div>
+            </div>
+
+            <!-- Супер-эмодзи -->
+            <div class="gadget">
+                <h2>🦸‍♂️ АРСЕНАЛ</h2>
+                <div class="power-emoji">
+                    <span title="Лазерный взгляд">👀🔥</span>
+                    <span title="Сила семьи">👨‍👩‍👧‍👦💪</span>
+                    <span title="Полет">🦸‍♂️✈️</span>
+                    <span title="Торт-бомба">🎂💣</span>
+                </div>
+                <p style="text-align: center; margin-top: 20px;">Наведи на эмодзи для активации</p>
+            </div>
+        </div>
+
+        <!-- Большая кнопка фейерверка -->
+        <button id="fireworks-btn">🎉 ЗАПУСТИТЬ ПРАЗДНИЧНЫЙ САЛЮТ 🎉</button>
+
+        <footer>
+            ⚡ С любовью от твоей команды супергероев. Сериал "Папа и его сила" (бесконечный сезон) ⚡
+        </footer>
+    </div>
+
+        <script src="./script.js"></script>
+</body>
+</html>
